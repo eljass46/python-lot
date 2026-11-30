@@ -9,4 +9,8 @@ else:
         b = int(input())
         c.append(b)
     s = int(input("Szukana liczba: "))
-    
+    d = len(c)
+    e = int()
+    for n in range(d):
+        if c[n] == s:
+            print(f"Indeks: {n}")
